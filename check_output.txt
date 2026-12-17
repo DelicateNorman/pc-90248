@@ -1,0 +1,10 @@
+python3 -IBS submission/paths.py
+All 4096 side-two fields: 120 positive gains; 794 subset comparisons
+640 local endpoint cases; 317 nonnegative optima; 148 leave the endpoint rectangle
+Long paired runs: 50 cases; a one-step retreat gives gain 23
+Four insertions vs original: 10 10
+12 five-mark edits force visits and admit reconstruction
+
+python3 -IBS submission/stationary.py
+Three exact joint Bernoulli frontier laws; three wrong-odds controls rejected
+507 geometric output masses; scale and interval constants passed
